@@ -28,6 +28,7 @@
 <!-- CONCLUIDAS:INICIO -->
 
 <p align="center">
+  <a href="https://kikachangames.github.io/higurashi-minijogos/"><img src="img/cards/higurashi-minijogos.webp" width="32%" alt="Higurashi Minijogos | Lançamento: 25/12/2026"></a>
   <a href="https://kikachangames.github.io/moon/"><img src="img/cards/moon.webp" width="32%" alt="MOON. | Lançamento: 21/11/2026"></a>
   <a href="https://kikachangames.github.io/air-steam/"><img src="img/cards/air-steam.webp" width="32%" alt="AIR (Steam) | Lançamento: 23/07/2026"></a>
   <a href="https://kikachangames.github.io/jouka/"><img src="img/cards/jouka-no-monshou-o-emblema-da-chama-sagrada.webp" width="32%" alt="Jouka no Monshou - O Emblema da Chama Sagrada | Lançamento: 21/06/2026"></a>
