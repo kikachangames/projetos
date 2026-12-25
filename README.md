@@ -149,5 +149,5 @@
 
 ---
 
-<p><sub>Última atualização: 19/12/2026</sub></p>
+<p><sub>Última atualização: 25/12/2026</sub></p>
 <p><sub>Kikachan Games (Desde 2024) <a href="https://kikachangames.github.io/projetos/">Projetos</a> - <a href="https://twitter.com/kikachangames/">X</a> - <a href="https://discord.gg/jsm8yKtu2E">Discord</a> - <a href="https://kikachan-games.itch.io/">Itch</a></sub></p>
