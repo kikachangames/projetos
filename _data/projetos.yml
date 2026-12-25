@@ -32,6 +32,12 @@ em_andamento:
     
 
 concluidas:
+  - nome: "Higurashi Minijogos"
+    link: "https://kikachangames.github.io/higurashi-minijogos/"
+    imagem: "https://github.com/user-attachments/assets/8c751e87-2d1b-4314-81fd-ae3f2ae4b32e"
+    lancamento: "25/12/2026"
+    status: "100% traduzido"
+    
   - nome: "MOON."
     link: "https://kikachangames.github.io/moon/"
     imagem: "https://kikachangames.github.io/projetos/cover_moonp.jpg"
